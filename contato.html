@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INOVA - Contato</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+  <style>
+    .container{
+      max-width:800px;
+      margin:40px auto;
+      background:var(--card-bg);
+      padding:40px 30px;
+      border-radius:12px;
+      box-shadow:var(--shadow);
+    }
+    h2{color:var(--primary);text-align:center;margin-bottom:20px}
+    p.intro{color:var(--muted);text-align:center;margin-bottom:30px}
+    form{display:flex;flex-direction:column;gap:16px}
+    label{font-weight:bold;color:var(--text)}
+    input,textarea{
+      padding:10px 14px;border:1px solid #ccc;border-radius:6px;
+      font-size:1rem;font-family:inherit
+    }
+    textarea{min-height:120px;resize:vertical}
+    button{
+      background:var(--accent);color:#fff;border:none;border-radius:8px;
+      padding:12px;font-weight:bold;font-size:1rem;cursor:pointer;
+      transition:background .3s
+    }
+    button:hover{background:#e0a600}
+    /* bloco especialistas */
+    .experts{margin-top:50px}
+    .experts h3{color:var(--primary);margin-bottom:10px}
+    .experts p{color:var(--muted);margin-bottom:20px}
+    .experts ul{color:var(--text);line-height:1.6;padding-left:18px}
+    .experts a{color:var(--primary);text-decoration:none;font-weight:bold}
+    .experts a:hover{color:var(--accent)}
+    /* rodapé */
+    footer{margin-top:60px;padding:30px 20px;background:var(--text);color:#fff;text-align:center}
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="text-align:center;color:var(--primary);margin-top:30px">INOVA</h1>
+    <p style="text-align:center;color:var(--muted);margin-bottom:10px">Entre em contato conosco</p>
+  </header>
+
+  <main class="container">
+    <h2>Fale com a equipe INOVA</h2>
+    <p class="intro">Dúvidas, sugestões ou parcerias? Preencha o formulário abaixo e responderemos em breve.</p>
+
+    <!-- Formulário de contato -->
+    <form action="#" method="POST">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="email">E‑mail</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Especialistas / parceiros -->
+    <section class="experts">
+      <h3>Fale com um orientador vocacional parceiro</h3>
+      <p>Precisa de ajuda personalizada? Entre em contato com nossos especialistas credenciados:</p>
+      <ul>
+        <li><strong>Dra. Ana Souza</strong> (CRP 06/123456) – <a href="mailto:ana@inovaorienta.com">ana@inovaorienta.com</a></li>
+        <li><strong>Instituto Vocações</strong> – <a href="https://vocacoes.com.br" target="_blank">vocacoes.com.br</a></li>
+        <li><strong>Plantão de dúvidas</strong> (WhatsApp): <a href="https://wa.me/5511912345678" target="_blank">(11) 91234‑5678</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 INOVA. Desenvolvido para te ajudar a escolher com confiança.</p>
+  </footer>
+</body>
+</html>

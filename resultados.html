@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INOVA - Resultado do Teste</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+  <style>
+    .container {
+      max-width: 960px;
+      margin: 40px auto;
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      padding: 40px 30px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+    }
+
+    .perfil-destaque {
+      background: linear-gradient(135deg, #eaf4ff, #f0faff);
+      border-left: 6px solid var(--primary);
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    }
+
+    .perfil-destaque h3 {
+      color: var(--primary);
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    .perfil-destaque p {
+      color: var(--text);
+      font-size: 1rem;
+    }
+
+    .grafico-perfis {
+      background-color: #f4f4f4;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .grafico-perfis span {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .barra {
+      background-color: var(--background);
+      height: 10px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+
+    .preenchido {
+      height: 10px;
+      background-color: var(--primary);
+    }
+
+    .recomendacoes {
+      margin-top: 30px;
+    }
+
+    .recomendacoes h4 {
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .recomendacoes ul {
+      padding-left: 20px;
+      margin-bottom: 20px;
+    }
+
+    .recomendacoes li {
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .recomendacoes a {
+      color: var(--primary);
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .recomendacoes a:hover {
+      color: var(--accent);
+    }
+
+    .acoes {
+      text-align: center;
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .acoes a {
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+      display: inline-block;
+      min-width: 200px;
+      text-align: center;
+    }
+
+    .acoes a:hover {
+      background: #e0a600;
+    }
+
+    @media (max-width: 600px) {
+      .acoes {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .acoes a {
+        width: 100%;
+      }
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 30px 20px;
+      background-color: var(--text);
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="text-align:center; color: var(--primary); margin-top: 30px">INOVA</h1>
+    <p style="text-align:center; color: var(--muted); margin-bottom: 10px">Resultado do seu Teste Vocacional</p>
+  </header>
+
+  <main class="container">
+    <h2>Parabéns por concluir o teste!</h2>
+    <p class="intro">Abaixo estão os resultados com base nas suas escolhas. Use essas informações para refletir sobre seu futuro profissional.</p>
+
+    <div class="perfil-destaque">
+      <h3>Seu perfil predominante: Investigativo</h3>
+      <p>Você é movido por curiosidade, lógica e busca por conhecimento. Gosta de resolver problemas, analisar dados e entender como as coisas funcionam.</p>
+    </div>
+
+    <div class="grafico-perfis">
+      <span>Investigativo: 80%</span>
+      <div class="barra"><div class="preenchido" style="width: 80%;"></div></div>
+
+      <span>Realista: 60%</span>
+      <div class="barra"><div class="preenchido" style="width: 60%; background-color: var(--secondary);"></div></div>
+
+      <span>Social: 30%</span>
+      <div class="barra"><div class="preenchido" style="width: 30%; background-color: var(--accent);"></div></div>
+    </div>
+
+    <div class="recomendacoes">
+      <h4>Cursos e áreas recomendadas:</h4>
+      <ul>
+        <li>Engenharia de Software</li>
+        <li>Ciência de Dados</li>
+        <li>Matemática Aplicada</li>
+        <li>Física / Pesquisa Científica</li>
+      </ul>
+
+      <h4>Ambientes de trabalho sugeridos:</h4>
+      <ul>
+        <li>Laboratórios de tecnologia</li>
+        <li>Centros de pesquisa</li>
+        <li>Startups de inovação</li>
+        <li>Universidades e institutos de ciência</li>
+      </ul>
+    </div>
+
+    <div class="acoes">
+      <a href="profissoes.html">Explorar Profissões</a>
+      <a href="universidades.html">Ver Cursos</a>
+      <a href="teste.html">Refazer o Teste</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 INOVA. Criado para ajudar você a escolher com consciência e confiança.</p>
+  </footer>
+</body>
+</html>

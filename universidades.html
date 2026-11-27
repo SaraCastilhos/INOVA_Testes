@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INOVA - Universidades</title>
+  <link rel="stylesheet" href="css/estilo.css" />
+  <style>
+    .container {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: var(--card-bg);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--primary);
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 30px;
+      font-size: 1.1rem;
+    }
+
+    .curso-box {
+      border-left: 6px solid var(--accent);
+      background-color: #f8fafc;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .curso-box:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .curso-box h3 {
+      color: var(--secondary);
+      margin-bottom: 8px;
+    }
+
+    .curso-box p {
+      margin: 6px 0;
+      color: var(--text);
+    }
+
+    .tags {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background-color: var(--primary);
+      color: white;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+
+    .acoes {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .acoes a {
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+      display: inline-block;
+      margin: 10px;
+    }
+
+    .acoes a:hover {
+      background: #e0a600;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 30px 20px;
+      background-color: var(--text);
+      color: white;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="text-align:center; color: var(--primary); margin-top: 30px">INOVA</h1>
+    <p style="text-align:center; color: var(--muted); margin-bottom: 10px">Instituições e cursos que combinam com seu perfil</p>
+  </header>
+
+  <main class="container">
+    <h2>Universidades e Cursos Sugeridos</h2>
+    <p class="intro">Confira abaixo cursos recomendados de acordo com o seu perfil vocacional. Eles foram selecionados com base em áreas de interesse, competências e tendências de mercado.</p>
+
+    <div class="curso-box">
+      <h3>Engenharia de Software</h3>
+      <p><strong>Universidades:</strong> USP, UFMG, UTFPR</p>
+      <p><strong>Modalidade:</strong> Presencial</p>
+      <p><strong>Duração:</strong> 5 anos</p>
+      <div class="tags">
+        <span class="tag">Tecnologia</span>
+        <span class="tag">Investigativo</span>
+        <span class="tag">Exatas</span>
+      </div>
+    </div>
+
+    <div class="curso-box">
+      <h3>Ciência de Dados</h3>
+      <p><strong>Universidades:</strong> PUC-RS, UNICAMP, UFPE</p>
+      <p><strong>Modalidade:</strong> Presencial ou EAD</p>
+      <p><strong>Duração:</strong> 4 anos</p>
+      <div class="tags">
+        <span class="tag">Lógica</span>
+        <span class="tag">Tecnologia</span>
+        <span class="tag">Futuro</span>
+      </div>
+    </div>
+
+    <div class="curso-box">
+      <h3>Matemática Aplicada</h3>
+      <p><strong>Universidades:</strong> UFRJ, UFRGS, UFPR</p>
+      <p><strong>Modalidade:</strong> Presencial</p>
+      <p><strong>Duração:</strong> 4 anos</p>
+      <div class="tags">
+        <span class="tag">Raciocínio</span>
+        <span class="tag">Pesquisa</span>
+        <span class="tag">Ciências</span>
+      </div>
+    </div>
+
+    <div class="curso-box">
+      <h3>Engenharia Mecatrônica</h3>
+      <p><strong>Universidades:</strong> UNIFEI, UFSC, ITA</p>
+      <p><strong>Modalidade:</strong> Presencial</p>
+      <p><strong>Duração:</strong> 5 anos</p>
+      <div class="tags">
+        <span class="tag">Realista</span>
+        <span class="tag">Tecnologia</span>
+        <span class="tag">Engenharia</span>
+      </div>
+    </div>
+
+    <div class="acoes">
+      <a href="resultados.html">Voltar ao Resultado</a>
+      <a href="profissoes.html">Explorar Profissões</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 INOVA. Desenvolvido para te ajudar a escolher com confiança.</p>
+  </footer>
+</body>
+</html>

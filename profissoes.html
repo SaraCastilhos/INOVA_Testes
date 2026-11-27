@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INOVA - Profissões</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <style>
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      color: var(--primary);
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .intro-text {
+      text-align: center;
+      color: var(--muted);
+      max-width: 850px;
+      margin: 0 auto 40px;
+      font-size: 1.1rem;
+    }
+
+    .filtros {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 40px;
+      padding: 20px;
+      background: var(--background);
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    }
+
+    .filtros select {
+      padding: 12px 16px;
+      font-size: 1rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background-color: white;
+    }
+
+    .grade-profissoes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+
+    .card-profissao {
+      background-color: var(--card-bg);
+      border-left: 6px solid var(--accent);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card-profissao:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .card-profissao h3 {
+      color: var(--secondary);
+      margin-bottom: 12px;
+      font-size: 1.4rem;
+    }
+
+    .card-profissao p {
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .info-extra {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-top: auto;
+      border-top: 1px solid #e0e0e0;
+      padding-top: 12px;
+    }
+
+    .info-extra strong {
+      color: var(--primary);
+    }
+
+    footer {
+      margin-top: 60px;
+      background: var(--text);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="text-align:center; color: var(--primary); margin-top: 30px">INOVA</h1>
+    <p style="text-align:center; color: var(--muted); margin-bottom: 10px">Descubra sua profissão ideal com base no seu perfil</p>
+  </header>
+
+  <main class="container">
+    <h2>Profissões por Área e Perfil</h2>
+
+    <p class="intro-text">
+      Conheça diferentes carreiras organizadas por áreas de atuação e perfis vocacionais. Explore informações como habilidades exigidas, formação necessária, média salarial e muito mais. Use os filtros abaixo para refinar sua busca.
+    </p>
+
+    <div class="filtros">
+      <select name="area">
+        <option value="">Todas as áreas</option>
+        <option value="tecnologia">Tecnologia</option>
+        <option value="saude">Saúde</option>
+        <option value="exatas">Ciências Exatas</option>
+        <option value="humanas">Ciências Humanas</option>
+        <option value="artes">Artes e Design</option>
+      </select>
+
+      <select name="perfil">
+        <option value="">Todos os perfis</option>
+        <option value="investigativo">Investigativo</option>
+        <option value="social">Social</option>
+        <option value="empreendedor">Empreendedor</option>
+        <option value="realista">Realista</option>
+        <option value="convencional">Convencional</option>
+        <option value="artistico">Artístico</option>
+      </select>
+    </div>
+
+    <div class="grade-profissoes">
+      <div class="card-profissao">
+        <h3>Engenheiro de Software</h3>
+        <p>Desenvolve sistemas, aplicativos e soluções digitais. Ideal para quem possui raciocínio lógico, pensamento analítico e curiosidade tecnológica.</p>
+        <div class="info-extra">
+          <strong>Área:</strong> Tecnologia<br>
+          <strong>Perfil:</strong> Investigativo<br>
+          <strong>Formação:</strong> Ciência da Computação ou Engenharia<br>
+          <strong>Salário médio:</strong> R$ 7.500,00<br>
+          <strong>Habilidades:</strong> Programação, resolução de problemas, lógica, trabalho em equipe
+        </div>
+      </div>
+
+      <div class="card-profissao">
+        <h3>Psicólogo</h3>
+        <p>Atua no cuidado da saúde mental, auxiliando indivíduos a enfrentarem questões emocionais e comportamentais.</p>
+        <div class="info-extra">
+          <strong>Área:</strong> Saúde<br>
+          <strong>Perfil:</strong> Social<br>
+          <strong>Formação:</strong> Psicologia (CRP obrigatório)<br>
+          <strong>Salário médio:</strong> R$ 3.500,00<br>
+          <strong>Habilidades:</strong> Comunicação, empatia, escuta ativa, ética profissional
+        </div>
+      </div>
+
+      <div class="card-profissao">
+        <h3>Designer Gráfico</h3>
+        <p>Cria soluções visuais criativas para marcas, empresas e mídias. Une estética, comunicação e propósito.</p>
+        <div class="info-extra">
+          <strong>Área:</strong> Artes e Design<br>
+          <strong>Perfil:</strong> Artístico<br>
+          <strong>Formação:</strong> Design Gráfico ou áreas correlatas<br>
+          <strong>Salário médio:</strong> R$ 3.000,00<br>
+          <strong>Habilidades:</strong> Criatividade, senso estético, domínio de ferramentas gráficas
+        </div>
+      </div>
+
+      <div class="card-profissao">
+        <h3>Médico</h3>
+        <p>Diagnostica, trata e previne doenças. Exige dedicação, formação longa e equilíbrio emocional.</p>
+        <div class="info-extra">
+          <strong>Área:</strong> Saúde<br>
+          <strong>Perfil:</strong> Realista<br>
+          <strong>Formação:</strong> Medicina (graduação + residência)<br>
+          <strong>Salário médio:</strong> R$ 10.000,00<br>
+          <strong>Habilidades:</strong> Precisão, empatia, resistência emocional, ética
+        </div>
+      </div>
+
+      <div class="card-profissao">
+        <h3>Professor</h3>
+        <p>Transmite conhecimento, desenvolve habilidades e inspira alunos a crescer academicamente e pessoalmente.</p>
+        <div class="info-extra">
+          <strong>Área:</strong> Ciências Humanas<br>
+          <strong>Perfil:</strong> Social<br>
+          <strong>Formação:</strong> Licenciatura na área de atuação<br>
+          <strong>Salário médio:</strong> R$ 3.200,00<br>
+          <strong>Habilidades:</strong> Comunicação, paciência, organização, criatividade
+        </div>
+      </div>
+
+      <div class="card-profissao">
+        <h3>Administrador</h3>
+        <p>Gerencia equipes, recursos e projetos com foco em eficiência, liderança e tomada de decisões estratégicas.</p>
+        <div class="info-extra">
+          <strong>Área:</strong> Exatas / Negócios<br>
+          <strong>Perfil:</strong> Empreendedor<br>
+          <strong>Formação:</strong> Administração ou Gestão<br>
+          <strong>Salário médio:</strong> R$ 4.500,00<br>
+          <strong>Habilidades:</strong> Liderança, planejamento, tomada de decisão, visão analítica
+        </div>
+      </div>
+    </div>
+  </main>
+
+ <section style="margin-top: 60px;">
+  <h2 style="color: var(--primary); text-align: center; margin-bottom: 30px;">Ingresso Tradicional</h2>
+
+  <div style="
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  ">
+    <!-- ENEM -->
+    <div style="
+      border-left: 6px solid var(--accent);
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    ">
+      <h3 style="color: var(--secondary); margin-bottom: 10px;">ENEM</h3>
+      <p style="color: var(--text); font-size: 0.95rem;">
+        Use sua nota do Exame Nacional do Ensino Médio para concorrer a vagas em universidades públicas e privadas.
+      </p>
+    </div>
+
+    <!-- Vestibular -->
+    <div style="
+      border-left: 6px solid var(--accent);
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    ">
+      <h3 style="color: var(--secondary); margin-bottom: 10px;">Vestibular</h3>
+      <p style="color: var(--text); font-size: 0.95rem;">
+        Processo seletivo tradicional realizado diretamente pelas instituições. Confira datas e editais em cada universidade.
+      </p>
+    </div>
+
+    <!-- Transferência -->
+    <div style="
+      border-left: 6px solid var(--accent);
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    ">
+      <h3 style="color: var(--secondary); margin-bottom: 10px;">Transferência</h3>
+      <p style="color: var(--text); font-size: 0.95rem;">
+        Já está em outra graduação? Muitas universidades aceitam transferência externa para cursos similares.
+      </p>
+    </div>
+  </div>
+</section>
+
+</section>
+  <footer>
+    <p>&copy; 2025 INOVA. Descubra, planeje e construa seu futuro profissional.</p>
+  </footer>
+</body>
+</html>
