@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INOVA - Teste Vocacional e Guia de Carreira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #222;
+    }
+
+    header {
+      background-color: #1b3a4b;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-weight: 600;
+    }
+
+    .hero {
+      background-color: #eaf7ff;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      color: #1b3a4b;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .btn {
+      background-color: #00a86b;
+      color: white;
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #007f4f;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    section h3 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #1b3a4b;
+    }
+
+    section p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+
+    .cores {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .cor-item {
+      padding: 1rem;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .cor-item h4 {
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      background-color: #1b3a4b;
+      color: white;
+      text-align: center;
+      padding: 1.5rem 2rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>INOVA</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#teste">Teste</a>
+      <a href="#carreiras">Carreiras</a>
+      <a href="#cores">Cores</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Descubra seu Futuro Profissional</h2>
+    <p>O INOVA é uma plataforma que une testes vocacionais, informações sobre carreiras e apoio na escolha universitária para ajudar você a tomar decisões mais conscientes.</p>
+    <button class="btn">Comece Agora</button>
+  </section>
+
+  <section id="sobre">
+    <h3>Sobre o Projeto</h3>
+    <p>O projeto INOVA surgiu com o objetivo de guiar jovens na escolha de suas profissões, utilizando teorias como as Inteligências Múltiplas de Howard Gardner e o Método DISC.</p>
+    <p>Também abordamos a importância da psicologia na escolha profissional, apresentamos um guia completo sobre profissões e universidades.</p>
+  </section>
+
+  <section id="teste">
+    <h3>O Teste Vocacional</h3>
+    <p>Nosso teste é baseado em abordagens psicológicas modernas e confiáveis, com foco na identificação de aptidões, comportamentos e preferências pessoais.</p>
+    <p>Utilizamos o modelo DISC e a Teoria das Inteligências Múltiplas para fornecer um resultado claro e personalizado.</p>
+  </section>
+
+  <section id="carreiras">
+    <h3>Guia de Carreiras</h3>
+    <p>Conheça diferentes áreas de atuação, cursos universitários e requisitos do mercado. O INOVA oferece um panorama atualizado das profissões para facilitar sua decisão.</p>
+    <p>Além disso, trazemos conteúdos sobre a importância da formação acadêmica, empregabilidade e tendências futuras.</p>
+  </section>
+
+  <section id="cores">
+    <h3>Psicologia das Cores no INOVA</h3>
+    <div class="cores">
+      <div class="cor-item" style="border-left: 8px solid #007fff;">
+        <h4>Azul</h4>
+        <p>Representa confiança, tranquilidade e estabilidade — ideal para transmitir segurança nas decisões.</p>
+      </div>
+      <div class="cor-item" style="border-left: 8px solid #00a86b;">
+        <h4>Verde</h4>
+        <p>Ligado ao crescimento, renovação e equilíbrio, perfeito para temas de autodescoberta e evolução pessoal.</p>
+      </div>
+      <div class="cor-item" style="border-left: 8px solid #ff6600;">
+        <h4>Laranja</h4>
+        <p>Evoca energia e entusiasmo, estimulando a ação e a motivação para buscar novos caminhos.</p>
+      </div>
+      <div class="cor-item" style="border-left: 8px solid #333;">
+        <h4>Preto & Cinza</h4>
+        <p>Neutros e sofisticados, ajudam a valorizar os conteúdos principais e equilibrar a paleta visual.</p>
+      </div>
+      <div class="cor-item" style="border-left: 8px solid #fff;">
+        <h4>Branco</h4>
+        <p>Simboliza clareza, simplicidade e espaço mental, reforçando a ideia de um recomeço consciente.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 INOVA - Todos os direitos reservados.</p>
+  </footer>
+</body>
+
+</html>
